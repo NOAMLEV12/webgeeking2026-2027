@@ -4,17 +4,17 @@
     <meta charset="utf-8" />
     <title>דף הרשמה</title>
 
-    <!-- טעינת קובץ האימות ואתחול התאריכים ב-JavaScript -->
+    <!-- טעינת קובץ האימות ואתחול התאריכים - -->
     <script src="../js/validation.js"></script>
 </head>
 <body onload="pageInitilize()">
 
-    <!-- טבלה עליונה: פריסה, לוגו, תפריט ניווט וכותרת העמוד -->
+    <!--טבלה עליונה-->
     <table align="center" border="1"
            style="width:75%" cellpadding="15">
 
         <tr>
-            <!-- שורה ריקה שמגדירה פריסה של 16 עמודות לטבלה העליונה -->
+            <!-- שורה ריקה שמגדירה פריסה של 16 עמודות לטבלה  -->
             <th colspan="16"></th>
         </tr>
 
@@ -30,7 +30,7 @@
         </tr>
 
         <tr>
-            <!-- באנר כותרת דף ההרשמה -->
+            <!--  כותרת דף ההרשמה -->
             <td colspan="16"
                 align="center"
                 style="background-color:rgb(112, 216, 122);color:white">
@@ -42,12 +42,12 @@
 
     <br />
 
-     <!-- action="submit.html" -  טופס הרשמה: דף היעד אם כל הבדיקות עוברות בהצלחה
+     <!-- action="submit.html" -  טופס הרשמה: דף הבודק אם כל הבדיקות עוברות בהצלחה
          onsubmit="return validate()" - מריץ את בדיקות התקינות; החזרת false עוצרת את השליחה -->
     <form action="https://handasaim.co.il/" method="post"
           onsubmit="return validate()">
 
-        <!--( טבלה ראשית המחולקת לשני חצאים 50% כל צד) -->
+        <!--( טבלה ראשית המחולקת לשני חצאים   ) -->
         <table align="center" border="1"
                style="width:75%" cellpadding="10">
 
@@ -59,17 +59,17 @@
                     <table border="1" dir="rtl"
                            width="100%" cellpadding="10">
 
-                        <!-- שורת טלפון נייד: קידומת + 7 ספרות -->
+                        <!-- שורת טלפון נייד: קידומת 7 ספרות -->
                         <tr>
                             <td><h4>טלפון:</h4></td>
                             <td>
-                                <!-- רשימת קידומות נייד; ברירת מחדל 054 -->
+                                <!-- רשימת קידומות נייד; ברירת מחדל 052 -->
                                 <select id="pref" name="pref">
                                     <option value="050">050</option>
                                     <option value="051">051</option>
                                     <option value="052" selected>052</option>
                                     <option value="053">053</option>
-                                    <option value="054" selected>054</option>
+                                    <option value="054" >054</option>
                                     <option value="055">055</option>
                                     <option value="056">056</option>
                                     <option value="057">057</option>
@@ -91,7 +91,7 @@
                             </td>
                         </tr>
 
-                        <!--  java script שורת  לידה: האפשרויות מתמלאות ומתעדכנות דרך  -->
+                        <!--  שורת  לידה: האפשרויות מתמלאות ומתעדכנות   -->
                         <tr>
                             <td><h4>תאריך לידה:</h4></td>
                             <td>
